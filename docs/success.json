@@ -1,0 +1,124 @@
+{
+  "name": "Hindi confirmation",
+  "id": "8611664b-c808-452a-a933-2be332c714d4",
+  "start": "2026-12-28 14:25:19.756744+00:00",
+  "end": "2026-12-28 14:25:19.767309+00:00",
+  "error": null,
+  "children": [
+    {
+      "name": "call",
+      "id": "01a2bd0a-9f8e-730f-a265-34a25da0f89a",
+      "start": "2026-12-28 14:25:19.758121+00:00",
+      "end": "2026-12-28 14:25:19.759833+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableCallable",
+          "id": "01a2bd0a-9f8f-7781-b8d1-633e438d3518",
+          "start": "2026-12-28 14:25:19.759542+00:00",
+          "end": "2026-12-28 14:25:19.759799+00:00",
+          "error": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "detail",
+      "id": "01a2bd0a-9f90-74ee-815c-5c770271a371",
+      "start": "2026-12-28 14:25:19.760104+00:00",
+      "end": "2026-12-28 14:25:19.765398+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableSequence",
+          "id": "01a2bd0a-9f92-763d-8cfe-884cd9004a42",
+          "start": "2026-12-28 14:25:19.762095+00:00",
+          "end": "2026-12-28 14:25:19.765325+00:00",
+          "error": null,
+          "children": [
+            {
+              "name": "ChatPromptTemplate",
+              "id": "01a2bd0a-9f92-763d-8cfe-884deb08f0c3",
+              "start": "2026-12-28 14:25:19.762725+00:00",
+              "end": "2026-12-28 14:25:19.763163+00:00",
+              "error": null,
+              "children": []
+            },
+            {
+              "name": "FakeListChatModel",
+              "id": "01a2bd0a-9f93-7760-8fe8-223afeed045a",
+              "start": "2026-12-28 14:25:19.763384+00:00",
+              "end": "2026-12-28 14:25:19.764711+00:00",
+              "error": null,
+              "children": []
+            },
+            {
+              "name": "PydanticOutputParser",
+              "id": "01a2bd0a-9f94-71d5-82ed-dc382f710167",
+              "start": "2026-12-28 14:25:19.764837+00:00",
+              "end": "2026-12-28 14:25:19.765309+00:00",
+              "error": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "decide",
+      "id": "01a2bd0a-9f95-7430-8175-05d12d454d85",
+      "start": "2026-12-28 14:25:19.765691+00:00",
+      "end": "2026-12-28 14:25:19.766417+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableCallable",
+          "id": "01a2bd0a-9f96-70bb-bf7e-583cfdbaa2aa",
+          "start": "2026-12-28 14:25:19.766124+00:00",
+          "end": "2026-12-28 14:25:19.766394+00:00",
+          "error": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "save",
+      "id": "01a2bd0a-9f96-70bb-bf7e-583d76cbf764",
+      "start": "2026-12-28 14:25:19.766647+00:00",
+      "end": "2026-12-28 14:25:19.767168+00:00",
+      "error": null,
+      "children": []
+    }
+  ],
+  "inputs": {
+    "visit": 9,
+    "key": "1",
+    "reply": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे"
+  },
+  "outputs": {
+    "visit": 9,
+    "key": "1",
+    "reply": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे",
+    "transcript": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "1",
+      "Thanks for confirming.",
+      "What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं।",
+      "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे",
+      "Complete details and matching 14:00 reservation."
+    ],
+    "details": {
+      "problem": "फ्रिज ठंडा नहीं हो रहा",
+      "landmark": "मंदिर के पास",
+      "slot": "14",
+      "intent": "visit",
+      "urgent": false,
+      "question": null
+    },
+    "outcome": "confirmed",
+    "reason": "Complete details and matching 14:00 reservation.",
+    "human": false,
+    "replacement": null,
+    "attempt": "a8a56fcb-e478-4cf2-b82c-4cdfa479ccd5"
+  }
+}

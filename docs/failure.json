@@ -1,0 +1,23 @@
+{
+  "name": "Rejected duplicate",
+  "id": "00622874-b9ec-42a8-a8fd-2b29e5d6f77d",
+  "start": "2026-12-28 14:25:19.767435+00:00",
+  "end": "2026-12-28 14:25:19.773368+00:00",
+  "error": "ValueError('Visit is not pending or is suppressed')",
+  "children": [
+    {
+      "name": "call",
+      "id": "01a2bd0a-9f98-716e-980c-36beba424999",
+      "start": "2026-12-28 14:25:19.768157+00:00",
+      "end": "2026-12-28 14:25:19.769841+00:00",
+      "error": "ValueError('Visit is not pending or is suppressed')",
+      "children": []
+    }
+  ],
+  "inputs": {
+    "visit": 9,
+    "key": "1",
+    "reply": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे"
+  },
+  "outputs": {}
+}

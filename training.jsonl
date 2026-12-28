@@ -1,0 +1,10 @@
+{"input": "Washer leaking, near school, 9 am", "output": {"problem": "washer leaking", "landmark": "near school", "slot": "09", "intent": "visit", "urgent": false, "question": null}}
+{"input": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे", "output": {"problem": "फ्रिज ठंडा नहीं हो रहा", "landmark": "मंदिर के पास", "slot": "14", "intent": "visit", "urgent": false, "question": null}}
+{"input": "AC not working, opposite library, 11 am", "output": {"problem": "ac not working", "landmark": "opposite library", "slot": "11", "intent": "visit", "urgent": false, "question": null}}
+{"input": "मशीन खराब, बैंक के सामने, शाम 4 बजे", "output": {"problem": "मशीन खराब", "landmark": "बैंक के सामने", "slot": "16", "intent": "visit", "urgent": false, "question": null}}
+{"input": "Actually, I will not be home", "output": {"problem": null, "landmark": null, "slot": null, "intent": "unavailable", "urgent": false, "question": null}}
+{"input": "कॉल मत करें", "output": {"problem": null, "landmark": null, "slot": null, "intent": "stop", "urgent": false, "question": null}}
+{"input": "Come sometime after lunch, maybe", "output": {"problem": null, "landmark": null, "slot": null, "intent": "unclear", "urgent": false, "question": null}}
+{"input": "जलने की गंध, स्कूल के पास, सुबह 9 बजे", "output": {"problem": "जलने की गंध", "landmark": "स्कूल के पास", "slot": "09", "intent": "visit", "urgent": true, "question": null}}
+{"input": "How much will the repair cost?", "output": {"problem": null, "landmark": null, "slot": null, "intent": "question", "urgent": false, "question": "How much will the repair cost?"}}
+{"input": "फ्रिज खराब, सुबह 11 बजे", "output": {"problem": "फ्रिज खराब", "landmark": null, "slot": "11", "intent": "visit", "urgent": false, "question": null}}

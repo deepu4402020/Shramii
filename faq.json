@@ -1,0 +1,5 @@
+[
+  {"terms":["inspection fee","visit fee","visit charge","जाँच शुल्क","विजिट फीस"],"answer":"The inspection fee is ₹250. / जाँच शुल्क ₹250 है।"},
+  {"terms":["filter price","filter cost","फिल्टर की कीमत"],"answer":"A standard filter costs ₹400, excluding labour. / साधारण फिल्टर ₹400 का है, मजदूरी अलग है।"},
+  {"terms":["service hours","time slots","available times","समय क्या"],"answer":"Visits start at 09:00, 11:00, 14:00 or 16:00 IST. / समय सुबह 9, 11 या दोपहर 2, 4 बजे है।"}
+]

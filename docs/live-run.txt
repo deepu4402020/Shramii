@@ -1,0 +1,87 @@
+
+Visit 01
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 7 → Invalid key. We will review your booking. → [Queued for human review]
+
+review No valid keypad selection.
+
+Visit 02
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → [silence] → [no answer] → [Queued for human review]
+
+review No answer. Hold for retry.
+
+Visit 03
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 1 → Thanks for confirming. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → Actually, I will not be home
+{'problem': None, 'landmark': None, 'slot': None, 'intent': 'unavailable', 'urgent': False, 'question': None}
+cancelled Customer will not be home. Tomorrow’s slot released.
+{'visit': 11, 'reason': 'First pre-approved standby for 09:00 after visit 3 released it.'}
+
+Visit 04
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 1 → Thanks for confirming. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → Come sometime after lunch, maybe → [Queued for human review]
+{'problem': None, 'landmark': None, 'slot': None, 'intent': 'unclear', 'urgent': False, 'question': None}
+review Unclear availability or missing details. Keep original slot.
+
+Visit 05
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 3 → Let me check availability. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → AC leaking, near library, 9 am → [Queued for human review]
+{'problem': 'ac leaking', 'landmark': 'near library', 'slot': '09', 'intent': 'visit', 'urgent': False, 'question': None}
+review 09:00 full. Hold original 11:00 for human review.
+
+Visit 06
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 1 → Thanks for confirming. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → Burning smell from the appliance, near park, 4 pm → [Queued for human review]
+{'problem': 'burning smell from the appliance', 'landmark': 'near park', 'slot': '16', 'intent': 'visit', 'urgent': True, 'question': None}
+urgent Potential hazard. Immediate human review required.
+
+Visit 07
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 1 → Thanks for confirming. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → How much will the repair cost? → I don't know that answer. A human will follow up. → [Queued for human review]
+{'problem': None, 'landmark': None, 'slot': None, 'intent': 'question', 'urgent': False, 'question': 'How much will the repair cost?'}
+review Question outside FAQ or price list.
+
+Visit 08
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → Do not call me again → Understood. → [Queued for human review]
+{'problem': None, 'landmark': None, 'slot': None, 'intent': 'stop', 'urgent': False, 'question': None}
+review Calls suppressed. Human to verify booking without calling.
+
+Visit 09
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 1 → Thanks for confirming. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, दोपहर 2 बजे
+{'problem': 'फ्रिज ठंडा नहीं हो रहा', 'landmark': 'मंदिर के पास', 'slot': '14', 'intent': 'visit', 'urgent': False, 'question': None}
+confirmed Complete details and matching 14:00 reservation.
+
+Visit 10
+Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 3 → Let me check availability. → What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं। → Washer leaking, opposite school, 11 am
+{'problem': 'washer leaking', 'landmark': 'opposite school', 'slot': '11', 'intent': 'visit', 'urgent': False, 'question': None}
+moved Requested 11:00 available. Moved from 16:00.
+{'visit': 14, 'reason': 'First pre-approved standby for 16:00 after visit 10 released it.'}
+
+Dispatch 2026-12-28
+Asha 16:00 Nila First pre-approved standby for 16:00 after visit 10 released it.
+Ira 09:00 Kavi First pre-approved standby for 09:00 after visit 3 released it.
+Ira 11:00 Jay Requested 11:00 available. Moved from 16:00.
+Ira 14:00 Indu Complete details and matching 14:00 reservation.
+Human queue [1, 2, 4, 5, 6, 7, 8]
+{
+  "_id": "c726c9d4-c17a-4a60-ba1b-b6080415d5b5",
+  "visit": 6,
+  "day": "2026-12-28",
+  "transcript": [
+    "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+    "1",
+    "Thanks for confirming.",
+    "What is the appliance problem, nearby landmark and preferred time (09, 11, 14 or 16 IST)? / समस्या, पास की जगह और समय बताएं।",
+    "Burning smell from the appliance, near park, 4 pm",
+    "[Queued for human review]",
+    "Potential hazard. Immediate human review required."
+  ],
+  "extracted": {
+    "problem": "burning smell from the appliance",
+    "landmark": "near park",
+    "slot": "16",
+    "intent": "visit",
+    "urgent": true,
+    "question": null
+  },
+  "decision": {
+    "outcome": "urgent",
+    "human": true,
+    "reason": "Potential hazard. Immediate human review required.",
+    "replacement": null
+  }
+}
