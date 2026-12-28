@@ -1,6 +1,8 @@
 # Shramii · Repair visit confirmation
 
-A text-only simulation for ten mock visits, three technicians and four standby customers. No phone provider or real customer data. [Watch the three-minute narrated walkthrough](docs/demo.mp4) · [Live database output](docs/live-run.txt) · [Integration design](docs/integration.md) · [10 training examples](training.jsonl)
+A text-only simulation for ten mock visits, three technicians and four standby customers. No phone provider or real customer data. [Watch the three-minute narrated walkthrough](docs/demo.mp4) · [Assignment verification](docs/verification.md) · [Live database output](docs/live-run.txt) · [Integration design](docs/integration.md) · [10 training examples](training.jsonl)
+
+**Hosted LangSmith traces** · [Successful Hindi confirmation](https://aws.smith.langchain.com/public/15158a51-cce0-49f5-9e79-562c8a9cf923/r) · [Failed duplicate attempt](https://aws.smith.langchain.com/public/34cdd36d-fbf7-45ad-bfbc-63c05d980bad/r)
 
 ## Run in a few minutes
 
@@ -24,6 +26,7 @@ With Docker Compose running, use these commands in the activated environment.
 ```sh
 docker compose up -d --wait
 python demo.py --live-db
+CHECK_LIVE_DB=1 python -m pytest -q
 docker compose exec -T postgres psql -U postgres -d repairs -c "SET TIME ZONE 'Asia/Kolkata'" -f - < schedule.sql
 docker compose exec -T mongo mongosh repairs --quiet --eval 'db.calls.findOne({visit:6})'
 docker compose exec -T mongo mongosh repairs --quiet --eval 'db.calls.find({"decision.human":true},{visit:1,"decision.reason":1}).toArray()'
@@ -84,4 +87,4 @@ Four dispatches include two replacements. Seven original visits remain on hold. 
 
 Run `python traces.py --local` to recreate the [successful confirmation](docs/success.json) and [failed duplicate](docs/failure.json) as local callback records. Replaying visit 9 after confirmation raises a real pending-visit error. A business handoff by itself is a successful graph execution.
 
-For hosted LangSmith traces, set `LANGSMITH_API_KEY` in the Git-ignored `.env` and run `python traces.py`. It traces the two mock runs, reads them back, checks their error status and prints the two workspace URLs. Use `python traces.py --share` to create public links for the two synthetic runs and write them to `docs/langsmith.md`. Keep this option limited to mock data. The model API key is optional for this trace script.
+For new hosted LangSmith traces, set `LANGSMITH_API_KEY` in the Git-ignored `.env`. Set `LANGSMITH_ENDPOINT` to the workspace region if needed. These runs used `https://aws.api.smith.langchain.com`. Keep `LANGSMITH_PROJECT` as a project name. Run `python traces.py`. It traces the two mock runs, reads them back, checks their error status and prints the two workspace URLs. Use `python traces.py --share` to create public links for the two synthetic runs and write them to `docs/langsmith.md`. Keep this option limited to mock data. The model API key is optional for this trace script.

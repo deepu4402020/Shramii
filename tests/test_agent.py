@@ -5,7 +5,7 @@ import pytest
 
 from agent import build
 from demo import CASES
-from details import Details, answer
+from details import Details, answer, extract
 from store import ROOT, Store
 from traces import exercise
 
@@ -77,6 +77,8 @@ def test_cancel_and_optout():
         ("फिल्टर की कीमत?", True),
         ("How much will the repair cost?", False),
         ("Warranty?", False),
+        ("Is the inspection fee refundable?", False),
+        ("Does the filter price include delivery?", False),
     ],
 )
 def test_faq(q, known):
@@ -98,7 +100,9 @@ def test_samples():
     rows = (ROOT / "training.jsonl").read_text().splitlines()
     assert len(rows) == 10
     for row in rows:
-        Details.model_validate(json.loads(row)["output"])
+        sample = json.loads(row)
+        Details.model_validate(sample["output"])
+        assert extract(sample["input"]) == sample["output"]
 
 
 def test_trace_scenarios():

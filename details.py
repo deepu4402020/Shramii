@@ -157,6 +157,15 @@ def answer(question, online=False):
         or re.search(r"repair cost|total|कुल| and ", question.lower())
     ):
         return unknown, False
+    # The offline chat double cannot judge entailment. Only allow direct lookups.
+    if not online:
+        terms = next(item["terms"] for item in FAQ if item["answer"] == matches[0])
+        patterns = "|".join(re.escape(term) for term in terms)
+        if not re.fullmatch(
+            rf"(?:(?:what is|what are|how much is|how much does|tell me|what's) )?(?:(?:your|the|a) )?(?:{patterns})(?: cost| क्या है| कितनी है| कितना है)?[?.।]?",
+            question.strip().lower(),
+        ):
+            return unknown, False
     prompt = ChatPromptTemplate.from_messages(
         [
             (

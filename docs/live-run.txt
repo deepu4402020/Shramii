@@ -51,16 +51,16 @@ Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule. → 3 → L
 moved Requested 11:00 available. Moved from 16:00.
 {'visit': 14, 'reason': 'First pre-approved standby for 16:00 after visit 10 released it.'}
 
-Dispatch 2026-12-28
+Dispatch 2026-12-29
 Asha 16:00 Nila First pre-approved standby for 16:00 after visit 10 released it.
 Ira 09:00 Kavi First pre-approved standby for 09:00 after visit 3 released it.
 Ira 11:00 Jay Requested 11:00 available. Moved from 16:00.
 Ira 14:00 Indu Complete details and matching 14:00 reservation.
 Human queue [1, 2, 4, 5, 6, 7, 8]
 {
-  "_id": "c726c9d4-c17a-4a60-ba1b-b6080415d5b5",
+  "_id": "4d7b3019-5ba0-492d-84c5-62b29d3535dd",
   "visit": 6,
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "transcript": [
     "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
     "1",
